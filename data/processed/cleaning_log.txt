@@ -1,0 +1,14 @@
+1. Loaded raw Olympic data: 315,094 rows, 16 columns
+2. Kept Games from 1990 onward (schooling data starts in 1990): removed 148,900, left 166,194
+3. Standardized text columns (trimmed spaces, single spaces, upper case for sex and country codes)
+4. Converted age to a number; removed ages outside 10-80: removed 0
+5. Removed duplicate rows (same athlete, Games and event): removed 0
+6. Removed rows with no country code (cannot be joined): removed 3,907
+7. Set height and weight to empty where impossible (height outside 100-250 cm, weight outside 25-250 kg, or BMI outside 12-60): 3 rows
+8. Blank medal set to 'None'. Athlete medals: 21,096, distinct country-event medals: 10,380
+9. Added medal_data_complete (1 for Games up to 2016). From 2018 onward the source has fewer gold medals than events, so medal charts should use 1992-2016 or note this
+10. Missing values kept empty, not filled (filling would invent data): age 0.0%, height 15.4%, weight 17.1%, bmi 17.4%
+11. Joined schooling and population on country and year. Final master file: 162,287 rows, 30 columns
+    Unmatched schooling: 3,678 rows (2.3%), kept with empty values
+    Unmatched population: 387 rows (0.2%), kept with empty values
+12. Country-year summary: 2,591 rows
