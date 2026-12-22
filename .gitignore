@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS and Office temp files
+.DS_Store
+Thumbs.db
+~$*
+
+# Tableau temp files
+*.hyper
+
+# Editor and tool runtime folders
+.github/modernize/.runtime/
