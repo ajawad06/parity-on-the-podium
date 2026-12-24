@@ -4,9 +4,8 @@
 
 Do better-educated countries send more athletes and win more medals, and is the story different for women and men? "Parity" is equal participation, 50% women and 50% men. The "podium" is Olympic success. The project asks how close women have come to parity in taking part and in winning, and how a country's schooling fits in. It uses Olympic athlete records, national schooling data and population data, shown in 12 visualizations.
 
-Course project for CS 366 Data Visualization, Fall 2026, NUST SEECS (BSCS-D). Instructor: Dr. Arham Muslim.
+Course project for CS 366 Data Visualization.
 
-**Authors:** Abdullah Jawad, Muhammad Fasih ul Islam, Muhammad Hassaan Nadeem (group FAH).
 
 ## Key findings
 
